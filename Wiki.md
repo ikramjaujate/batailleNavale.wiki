@@ -34,7 +34,7 @@ Toute personne souhaitant jouer à la bataille navale.
 ### Définition des 3 niveaux de difficulté et des bateaux pour chaque niveaux : 
 * Facile (6x6) : The Dying Gull (1x2), HMS Intercepteur (1x3)
 * Normal (8x8) : The Dying Gull (1x2), HMS Intercepteur (1x3), Silent Mary(1x3)
-* Difficile (11x11) : The Dying Gull (1x2), HMS Intercepteur (1x3), Silent Mary(1x3), Queen Anne’s Revenge, Black Pearl (1x5)
+* Difficile (11x11) : The Dying Gull (1x2), HMS Intercepteur (1x3), Silent Mary(1x3), Queen Anne’s Revenge(1x4), Black Pearl (1x5)
 
 ## Contraintes techniques
 * Le programme doit être écrit en Python.
