@@ -52,4 +52,4 @@ Toute personne souhaitant jouer à la bataille navale.
 8. La partie se termine quand les quand les tours définit par le programmeur sont écoulés. Un message est affiché indiquant qui a gagné la partie.
 9. Il sera ensuite demandé au joueur s’il souhaite rejouer ou non. Selon sa réponse, une partie est relancée ou non.
 
-![Voici l'UML du Projet](https://github.com/ikramjaujate/batailleNavale/blob/main/images/UML.png)
+![Voici l'UML du Projet](https://github.com/ikramjaujate/batailleNavale/blob/main/images/UML.jpg)
