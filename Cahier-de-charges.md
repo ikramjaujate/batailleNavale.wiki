@@ -53,3 +53,7 @@ Toute personne souhaitant jouer à la bataille navale.
 9. Il sera ensuite demandé au joueur s’il souhaite rejouer ou non. Selon sa réponse, une partie est relancée ou non.
 
 ![Voici l'UML du Projet](https://github.com/ikramjaujate/batailleNavale/blob/main/images/UML.jpg)
+
+## Conclusion sur la méthode de travail
+Pour réaliser ce projet, nous avons utilisé différents outils de communication (Teams, Discord, ...). Nous réalisions plusieurs réunions par semaine (au départ de façon aléatoire) via ces outils pendant lesquels nous travaillons ensemble sur l'avancement du projet. Le contexte de la pandémie nous a un peu restreint car les réunions se faisaient seulement virtuellement il était donc parfois compliqué de partager nos idées. Malgré ceci, nous avons appris à s'organiser (planification des réunions) et à travailler à distance ce qui nous a permis de programmer de manière plus assidue.
+Si nous devrions refaire un projet dans ce contexte-ci, nous préparerions mieux nos réunions (horaires définis sur la semaine).
